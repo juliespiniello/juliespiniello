@@ -6,6 +6,7 @@ My name is Julie and I am a data & design manager in progressive politics and a 
 ✿ reading<br>
 ✿ baking<br>
 ✿ travelling<br>
+✿ home brewing/playing barista <br>
 ✿ collecting vinyls
 
 I'm hoping to use this as a space to share code for the creative tech projects that I'm exploring!
